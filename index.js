@@ -34,9 +34,6 @@ app.use("/api/reviews", reviewRoutes);
 app.use('/api/orders', orderRoutes);
 app.use('/api/stats', statsRoutes)
 
-//shivam1102
-//admin
-
 main()
   .then(() => console.log("mongodb is successfully connected."))
   .catch((err) => console.log(err));
